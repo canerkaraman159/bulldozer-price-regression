@@ -9,10 +9,10 @@ Kaggle'ın "Blue Book for Bulldozers" veri setini kullanarak ağır iş makinele
 
 ### Model Sonuçları
 
-* **MAE:** ~$7,177
-* **RMSLE:** ~0.293
-* **R² Skoru:** ~0.832
+* **MAE:** $7,177
+* **RMSLE:** 0.293
+* **R² Skoru:** 0.832
 
 ### Kullanılan Araçlar
 
-Python, Pandas, NumPy, Scikit-Learn, Matplotlib
+Python, Pandas, NumPy, Scikit-Learn, Matplotlib, Jupyter Notebook
